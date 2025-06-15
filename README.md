@@ -1,73 +1,55 @@
-# Welcome to your Lovable project
 
-## Project info
+# 🫐 Blueberry Greenhouse Planner
 
-**URL**: https://lovable.dev/projects/533adb25-e4b6-45f9-80d1-ab3137a857a0
+A fully defined layout system for planning a 10×20 meter greenhouse using Titan and Biloxi blueberry plants.  
+Built in React, styled for Lovable, and compatible with Base44 structured export.
 
-## How can I edit this code?
+## 📐 Features
 
-There are several ways of editing your application.
+- Coordinate-based 10×20 grid (A–J, 1–20)
+- Titan/Biloxi plant components (`<Pot />`)
+- Irrigation lines per row (`<IrrigationLine />`)
+- Layer control (`<LayerController />`)
+- Grid + label rendering (`<GridOverlay />`)
+- JSON & CSV export
+- Responsive layout (mobile-friendly, desktop-first)
+- Lovable-compliant structure with reusable components only
 
-**Use Lovable**
+## 📁 Structure
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/533adb25-e4b6-45f9-80d1-ab3137a857a0) and start prompting.
+```
+src/
+├── App.tsx
+├── main.tsx
+├── components/
+│   ├── Greenhouse.tsx
+│   ├── GridOverlay.tsx
+│   ├── Pot.tsx
+│   ├── IrrigationLine.tsx
+│   └── LayerController.tsx
+public/
+├── sprites/
+│   └── (plant and tile icons)
+├── index.html
+data/
+├── blueberry_grid_138.json
+```
 
-Changes made via Lovable will be committed automatically to this repo.
+## 🎨 Lovable Integration
 
-**Use your preferred IDE**
+💡 Built visually in Lovable using only the provided components.
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+- 📄 Prompt: [`LOVABLE_BINDING_PROMPT.md`](./LOVABLE_BINDING_PROMPT.md)  
+- ✅ Response: [`LOVABLE_RESPONSE.md`](./LOVABLE_RESPONSE.md)  
+- 🔗 [Live Design on Lovable](https://lovable.dev/projects/533adb25-e4b6-45f9-80d1-ab3137a857a0?messageId=aimsg_01jxt30ar2fh48dzmn9ze3e0xe)
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+## 🛠 Run Locally
 
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+```bash
+npm install
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+## 📄 License
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/533adb25-e4b6-45f9-80d1-ab3137a857a0) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+MIT – use freely, fork, adapt, and grow 🌱
